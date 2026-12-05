@@ -26,13 +26,13 @@
           <mxGeometry as="geometry" x="1000" y="347" width="44" height="65" />
         </mxCell>
         <mxCell id="search" value="Найти книгу" parent="system" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;ellipse;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;">
-          <mxGeometry as="geometry" x="85" y="72" width="190" height="62" />
+          <mxGeometry as="geometry" x="85" y="64" width="190" height="62" />
         </mxCell>
         <mxCell id="availability" value="Проверить наличие" parent="system" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;ellipse;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;">
-          <mxGeometry as="geometry" x="360" y="72" width="190" height="62" />
+          <mxGeometry as="geometry" x="360" y="64" width="190" height="62" />
         </mxCell>
-        <mxCell id="borrow" value="Выдать книгу" parent="system" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;ellipse;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fillColor=#DCEBFD;fontStyle=1;">
-          <mxGeometry as="geometry" x="85" y="205" width="190" height="62" />
+        <mxCell id="borrow" value="&lt;div style=&quot;font-weight:normal&quot;&gt;&lt;b&gt;Выдать книгу&lt;/b&gt;&lt;div style=&quot;border-top:1px solid #6583a8; margin:3px 0; padding-top:3px; font-size:12px&quot;&gt;&lt;b&gt;extension points&lt;/b&gt;&lt;br&gt;Нет экземпляров&lt;/div&gt;&lt;/div&gt;" parent="system" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;ellipse;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fillColor=#DCEBFD;fontStyle=1;">
+          <mxGeometry as="geometry" x="85" y="193" width="190" height="86" />
         </mxCell>
         <mxCell id="reserve" value="Забронировать&lt;br&gt;книгу" parent="system" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;ellipse;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;">
           <mxGeometry as="geometry" x="360" y="205" width="190" height="62" />
@@ -125,11 +125,11 @@
         <mxCell id="return-includes-fine" value="«include»" parent="1" edge="1" source="return" target="fine" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.42;entryX=0;entryY=0.5;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="scenario" value="Основной и альтернативный сценарии выдачи приведены в README.md." parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#52647C;fontSize=14;">
+        <mxCell id="scenario" value="Точка расширения «Нет экземпляров» относится к шагу 2 сценария выдачи в README.md." parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#52647C;fontSize=14;">
           <mxGeometry as="geometry" x="270" y="645" width="625" height="35" />
         </mxCell>
-        <mxCell id="extend-guard" value="[экземпляров нет]" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="539" y="377" width="96" height="32" />
+        <mxCell id="extend-guard" value="[нет&lt;br&gt;экземпляров&lt;br&gt;и есть согласие]" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=12;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="549" y="378" width="77" height="47" />
         </mxCell>
       </root>
     </mxGraphModel>
@@ -175,17 +175,11 @@
         <mxCell id="reserve-choice" value="" parent="reader-lane" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rhombus;fillColor=#FFF3D9;strokeColor=#9B6719;strokeWidth=1.4;">
           <mxGeometry as="geometry" x="121" y="463" width="40" height="40" />
         </mxCell>
-        <mxCell id="declined" value="" parent="reader-lane" vertex="1" style="shape=endState;fillColor=#182B44;strokeColor=#182B44;">
-          <mxGeometry as="geometry" x="130" y="545" width="24" height="24" />
-        </mxCell>
         <mxCell id="reserve" value="Создать бронь" parent="system-lane" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=1;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;">
           <mxGeometry as="geometry" x="68" y="509" width="215" height="54" />
         </mxCell>
         <mxCell id="reserved" value="Подтвердить бронь" parent="system-lane" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=1;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fillColor=#E9F6F1;strokeColor=#347866;">
           <mxGeometry as="geometry" x="68" y="605" width="215" height="54" />
-        </mxCell>
-        <mxCell id="reserved-end" value="" parent="system-lane" vertex="1" style="shape=endState;fillColor=#182B44;strokeColor=#182B44;">
-          <mxGeometry as="geometry" x="164" y="701" width="24" height="24" />
         </mxCell>
         <mxCell id="fork" value="" parent="system-lane" vertex="1" style="rounded=0;fillColor=#182B44;strokeColor=#182B44;">
           <mxGeometry as="geometry" x="380" y="387" width="363" height="8" />
@@ -202,19 +196,16 @@
         <mxCell id="notify" value="Показать подтверждение&lt;br&gt;и срок возврата" parent="system-lane" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=1;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fillColor=#E9F6F1;strokeColor=#347866;">
           <mxGeometry as="geometry" x="440" y="605" width="243" height="54" />
         </mxCell>
-        <mxCell id="issued-end" value="" parent="system-lane" vertex="1" style="shape=endState;fillColor=#182B44;strokeColor=#182B44;">
-          <mxGeometry as="geometry" x="549" y="701" width="24" height="24" />
-        </mxCell>
-        <mxCell id="start-request" value="" parent="1" edge="1" source="start" target="request" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;">
+        <mxCell id="start-request" value="" parent="1" edge="1" source="start" target="request" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="request-check" value="" parent="1" edge="1" source="request" target="check" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+        <mxCell id="request-check" value="" parent="1" edge="1" source="request" target="check" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="check-decision" value="" parent="1" edge="1" source="check" target="available" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;">
+        <mxCell id="check-decision" value="" parent="1" edge="1" source="check" target="available" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="yes-create" value="[есть экземпляр]" parent="1" edge="1" source="available" target="create" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.5;entryX=0.5;entryY=0;">
+        <mxCell id="yes-create" value="[есть экземпляр]" parent="1" edge="1" source="available" target="create" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.5;entryX=0.5;entryY=0;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="890" y="347" />
@@ -222,7 +213,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="no-empty" value="[экземпляров нет]" parent="1" edge="1" source="available" target="empty" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=0;exitY=0.5;entryX=0.5;entryY=0;">
+        <mxCell id="no-empty" value="[экземпляров нет]" parent="1" edge="1" source="available" target="empty" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;exitX=0;exitY=0.5;entryX=0.5;entryY=0;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="504" y="347" />
@@ -230,7 +221,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="empty-choose" value="" parent="1" edge="1" source="empty" target="choose" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+        <mxCell id="empty-choose" value="" parent="1" edge="1" source="empty" target="choose" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="350" y="445" />
@@ -238,13 +229,10 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="choose-decision" value="" parent="1" edge="1" source="choose" target="reserve-choice" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;">
+        <mxCell id="choose-decision" value="" parent="1" edge="1" source="choose" target="reserve-choice" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="no-reserve" value="[отказ]" parent="1" edge="1" source="reserve-choice" target="declined" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="yes-reserve" value="[согласие]" parent="1" edge="1" source="reserve-choice" target="reserve" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+        <mxCell id="yes-reserve" value="[согласие]" parent="1" edge="1" source="reserve-choice" target="reserve" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
           <mxGeometry as="geometry" relative="1">
             <Array as="points">
               <mxPoint x="295" y="611" />
@@ -252,38 +240,66 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="reserve-confirm" value="" parent="1" edge="1" source="reserve" target="reserved" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;">
+        <mxCell id="reserve-confirm" value="" parent="1" edge="1" source="reserve" target="reserved" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="confirm-end" value="" parent="1" edge="1" source="reserved" target="reserved-end" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;">
+        <mxCell id="create-fork" value="" parent="1" edge="1" source="create" target="fork" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="create-fork" value="" parent="1" edge="1" source="create" target="fork" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;">
+        <mxCell id="fork-receipt" value="" parent="1" edge="1" source="fork" target="receipt" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;exitX=0.24;exitY=1;entryX=0.5;entryY=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="fork-receipt" value="" parent="1" edge="1" source="fork" target="receipt" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=0.24;exitY=1;entryX=0.5;entryY=0;">
+        <mxCell id="fork-date" value="" parent="1" edge="1" source="fork" target="date" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;exitX=0.77;exitY=1;entryX=0.5;entryY=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="fork-date" value="" parent="1" edge="1" source="fork" target="date" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=0.77;exitY=1;entryX=0.5;entryY=0;">
+        <mxCell id="receipt-join" value="" parent="1" edge="1" source="receipt" target="join" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;exitX=0.5;exitY=1;entryX=0.24;entryY=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="receipt-join" value="" parent="1" edge="1" source="receipt" target="join" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=0.5;exitY=1;entryX=0.24;entryY=0;">
+        <mxCell id="date-join" value="" parent="1" edge="1" source="date" target="join" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;exitX=0.5;exitY=1;entryX=0.77;entryY=0;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="date-join" value="" parent="1" edge="1" source="date" target="join" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=0.5;exitY=1;entryX=0.77;entryY=0;">
+        <mxCell id="join-notify" value="" parent="1" edge="1" source="join" target="notify" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="join-notify" value="" parent="1" edge="1" source="join" target="notify" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;">
-          <mxGeometry as="geometry" relative="1" />
+        <mxCell id="outcomes-merge" value="" parent="system-lane" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rhombus;fillColor=#FFF3D9;strokeColor=#9B6719;strokeWidth=1.4;">
+          <mxGeometry as="geometry" x="206" y="678" width="34" height="34" />
         </mxCell>
-        <mxCell id="notify-end" value="" parent="1" edge="1" source="notify" target="issued-end" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;">
+        <mxCell id="activity-final" value="" parent="system-lane" vertex="1" style="shape=endState;fillColor=#182B44;strokeColor=#182B44;">
+          <mxGeometry as="geometry" x="211" y="765" width="24" height="24" />
+        </mxCell>
+        <mxCell id="decline-merge" value="[отказ]" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" source="reserve-choice" target="outcomes-merge">
+          <mxGeometry as="geometry" relative="1" x="-0.69">
+            <Array as="points">
+              <mxPoint x="186" y="823" />
+              <mxPoint x="502" y="823" />
+            </Array>
+            <mxPoint as="offset" x="16" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reserved-merge" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" source="reserved" target="outcomes-merge">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="506" y="804" />
+              <mxPoint x="553" y="804" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="issued-merge" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" source="notify" target="outcomes-merge">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="891" y="823" />
+              <mxPoint x="572" y="823" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="merge-final" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;" source="outcomes-merge" target="activity-final">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="state" name="3. Состояния Loan">
-    <mxGraphModel grid="0" page="1" pageWidth="1150" pageHeight="775" pageScale="1">
+    <mxGraphModel grid="0" page="1" pageWidth="1150" pageHeight="797" pageScale="1">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -296,7 +312,7 @@
         <mxCell id="initial" value="" parent="1" vertex="1" style="ellipse;aspect=fixed;fillColor=#182B44;strokeColor=#182B44;">
           <mxGeometry as="geometry" x="39" y="239" width="22" height="22" />
         </mxCell>
-        <mxCell id="active" value="&lt;b&gt;Активная выдача&lt;/b&gt;&lt;br&gt;entry / сохранить выдачу у читателя&lt;br&gt;exit / удалить выдачу из списка при возврате" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;swimlane;horizontal=1;startSize=44;fontStyle=1;fillColor=#E6EEF8;swimlaneFillColor=#F9FBFE;strokeColor=#37577D;strokeWidth=1.2;startSize=83;align=left;spacingLeft=12;">
+        <mxCell id="active" value="&lt;b&gt;Активная выдача&lt;/b&gt;&lt;div style=&quot;border-top:1px solid #6583a8; margin-top:4px; padding-top:4px; font-weight:normal&quot;&gt;entry / сохранить выдачу у читателя&lt;br&gt;exit / удалить выдачу из списка&lt;/div&gt;" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;swimlane;horizontal=1;startSize=44;fontStyle=1;fillColor=#E6EEF8;swimlaneFillColor=#F9FBFE;strokeColor=#37577D;strokeWidth=1.2;startSize=83;align=left;spacingLeft=12;rounded=1;arcSize=12;whiteSpace=wrap;">
           <mxGeometry as="geometry" x="151" y="135" width="520" height="255" />
         </mxCell>
         <mxCell id="active-initial" value="" parent="active" vertex="1" style="ellipse;aspect=fixed;fillColor=#182B44;strokeColor=#182B44;">
@@ -309,13 +325,13 @@
           <mxGeometry as="geometry" x="351" y="124" width="144" height="47" />
         </mxCell>
         <mxCell id="calculate" value="&lt;b&gt;Расчёт штрафа&lt;/b&gt;&lt;br&gt;entry / calculateFine(returnDate)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=1;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;">
-          <mxGeometry as="geometry" x="735" y="218" width="267" height="64" />
+          <mxGeometry as="geometry" x="811" y="218" width="270" height="64" />
         </mxCell>
         <mxCell id="fine-choice" value="" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rhombus;fillColor=#FFF3D9;strokeColor=#9B6719;strokeWidth=1.4;">
-          <mxGeometry as="geometry" x="846" y="368" width="45" height="45" />
+          <mxGeometry as="geometry" x="923" y="368" width="45" height="45" />
         </mxCell>
         <mxCell id="no-fine" value="Закрыта без штрафа" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=1;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fillColor=#E9F6F1;strokeColor=#347866;">
-          <mxGeometry as="geometry" x="585" y="513" width="225" height="57" />
+          <mxGeometry as="geometry" x="615" y="513" width="225" height="57" />
         </mxCell>
         <mxCell id="with-fine" value="Закрыта со штрафом" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=1;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fillColor=#FFF3D9;strokeColor=#9B6719;">
           <mxGeometry as="geometry" x="925" y="513" width="180" height="57" />
@@ -323,49 +339,57 @@
         <mxCell id="create-event" value="" parent="1" edge="1" source="initial" target="active" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.5;entryX=0;entryY=0.45;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="creation-note" value="После создания&lt;br&gt;new Loan(book, today)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#52647C;fontSize=14;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="30" y="279" width="119" height="58" />
-        </mxCell>
         <mxCell id="start-on-time" value="" parent="1" edge="1" source="active-initial" target="on-time" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
           <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="late-event" value="" parent="1" edge="1" source="on-time" target="overdue" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="return-event" value="" parent="1" edge="1" source="active" target="calculate" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.45;entryX=0;entryY=0.5;">
-          <mxGeometry as="geometry" relative="1" />
-        </mxCell>
-        <mxCell id="return-note" value="returnBook(loan, returnDate) [выдача активна]&lt;br&gt;/ вернуть экземпляр в доступный остаток" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#52647C;fontSize=14;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="697" y="163" width="391" height="61" />
         </mxCell>
         <mxCell id="fine-ready" value="" parent="1" edge="1" source="calculate" target="fine-choice" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="fine-zero" value="" parent="1" edge="1" source="fine-choice" target="no-fine" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=0;exitY=0.5;entryX=0.5;entryY=0;">
-          <mxGeometry as="geometry" relative="1">
-            <Array as="points">
-              <mxPoint x="698" y="391" />
-            </Array>
+        <mxCell id="state-note" value="Жизненный цикл начинается при создании Loan. Закрытая выдача больше не числится у читателя." parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#52647C;fontSize=14;">
+          <mxGeometry as="geometry" x="151" y="726" width="930" height="40" />
+        </mxCell>
+        <mxCell id="late-event" value="when(today &amp;gt; dueDate)" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" source="on-time" target="overdue">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="0" y="-13" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="fine-positive" value="" parent="1" edge="1" source="fine-choice" target="with-fine" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.5;entryX=0.5;entryY=0;">
-          <mxGeometry as="geometry" relative="1">
+        <mxCell id="return-event" value="returnBook(loan, returnDate) [выдача активна]&lt;br&gt;/ вернуть экземпляр в доступный остаток" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;exitX=1;exitY=0.45;entryX=0;entryY=0.5;labelWidth=312;" source="active" target="calculate">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="0" y="-48" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fine-zero" value="[fine = 0]" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" source="fine-choice" target="no-fine">
+          <mxGeometry as="geometry" relative="1" x="-0.54">
+            <Array as="points">
+              <mxPoint x="728" y="391" />
+            </Array>
+            <mxPoint as="offset" x="0" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fine-positive" value="[fine &amp;gt; 0]" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" source="fine-choice" target="with-fine">
+          <mxGeometry as="geometry" relative="1" x="-0.58">
             <Array as="points">
               <mxPoint x="1015" y="391" />
             </Array>
+            <mxPoint as="offset" x="21" y="0" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="state-note" value="Состояния определяются по сроку и результату возврата. Штраф вычисляется по дате возврата." parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#52647C;fontSize=14;">
-          <mxGeometry as="geometry" x="151" y="625" width="930" height="40" />
+        <mxCell id="state-final" value="" parent="1" vertex="1" style="shape=endState;fillColor=#182B44;strokeColor=#182B44;">
+          <mxGeometry as="geometry" x="848" y="664" width="24" height="24" />
         </mxCell>
-        <mxCell id="late-event-label" value="when(today &amp;gt; dueDate)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="362" y="243" width="132" height="22" />
+        <mxCell id="no-fine-end" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" source="no-fine" target="state-final">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="728" y="676" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="fine-zero-label" value="[fine = 0]" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="711" y="365" width="80" height="22" />
-        </mxCell>
-        <mxCell id="fine-positive-label" value="[fine &amp;gt; 0]" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="939" y="365" width="80" height="22" />
+        <mxCell id="with-fine-end" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" source="with-fine" target="state-final">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1015" y="676" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
@@ -378,119 +402,117 @@
         <mxCell id="title" value="Диаграмма коммуникации" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;">
           <mxGeometry as="geometry" x="40" y="26" width="1120" height="45" />
         </mxCell>
-        <mxCell id="subtitle" value="Прецедент «Выдать книгу» | Номера показывают порядок вызовов и их вложенность." parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#52647C;fontSize=14;">
+        <mxCell id="subtitle" value="Прецедент «Выдать книгу» | Линии показывают связи, стрелки отмечают направление сообщений." parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#52647C;fontSize=14;">
           <mxGeometry as="geometry" x="40" y="80" width="1120" height="42" />
         </mxCell>
         <mxCell id="actor" value="Читатель" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;strokeColor=#182B44;strokeWidth=1.5;spacingTop=5;">
-          <mxGeometry as="geometry" x="79" y="190" width="47" height="67" />
+          <mxGeometry as="geometry" x="92" y="199" width="44" height="64" />
         </mxCell>
-        <mxCell id="member" value="anna : Member" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=1;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fontStyle=4;fontSize=17;">
-          <mxGeometry as="geometry" x="355" y="198" width="190" height="62" />
+        <mxCell id="member" value="anna : Member" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=0;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fontStyle=4;fontSize=17;">
+          <mxGeometry as="geometry" x="475" y="202" width="195" height="62" />
         </mxCell>
-        <mxCell id="book" value="master : Book" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=1;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fontStyle=4;fontSize=17;">
-          <mxGeometry as="geometry" x="905" y="198" width="190" height="62" />
+        <mxCell id="book" value="master : Book" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=0;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fontStyle=4;fontSize=17;">
+          <mxGeometry as="geometry" x="970" y="202" width="190" height="62" />
         </mxCell>
-        <mxCell id="loan" value="loan : Loan" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=1;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fontStyle=4;fontSize=17;">
-          <mxGeometry as="geometry" x="880" y="494" width="190" height="60" />
+        <mxCell id="loan" value="loan : Loan" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=0;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fontStyle=4;fontSize=17;">
+          <mxGeometry as="geometry" x="902" y="466" width="193" height="61" />
         </mxCell>
-        <mxCell id="reservation" value="reservation : Reservation" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=1;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fontStyle=4;fontSize=17;">
-          <mxGeometry as="geometry" x="345" y="515" width="210" height="60" />
+        <mxCell id="reservation" value="reservation : Reservation" parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;rounded=0;arcSize=14;fillColor=#F1F6FC;strokeColor=#37577D;strokeWidth=1.4;fontStyle=4;fontSize=17;">
+          <mxGeometry as="geometry" x="118" y="466" width="230" height="61" />
         </mxCell>
-        <mxCell id="borrow-call" value="" parent="1" edge="1" source="actor" target="member" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;edgeStyle=none;endArrow=open;endFill=0;exitX=1;exitY=0.33;entryX=0;entryY=0.23;">
-          <mxGeometry as="geometry" relative="1" x="0" y="-12">
-            <mxPoint as="offset" x="0" y="0" />
-          </mxGeometry>
+        <mxCell id="comm-note" value="Если экземпляров нет, borrow возвращает null. Оформление брони начинается с сообщения 2 только при согласии читателя." parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#52647C;fontSize=14;">
+          <mxGeometry as="geometry" x="118" y="586" width="975" height="42" />
         </mxCell>
-        <mxCell id="reserve-call" value="" parent="1" edge="1" source="actor" target="member" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;edgeStyle=none;endArrow=open;endFill=0;exitX=1;exitY=0.75;entryX=0;entryY=0.75;">
-          <mxGeometry as="geometry" relative="1" x="0" y="22">
-            <mxPoint as="offset" x="0" y="0" />
-          </mxGeometry>
+        <mxCell id="reader-member" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;endArrow=none;exitX=1;exitY=0.53;entryX=0;entryY=0.5;" source="actor" target="member">
+          <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="can-borrow" value="" parent="1" edge="1" source="member" target="member" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;orthogonalLoop=1;jettySize=auto;exitX=0.21;exitY=0;entryX=0.74;entryY=0;">
-          <mxGeometry as="geometry" relative="1" x="0" y="4">
+        <mxCell id="member-book" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" source="member" target="book">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="member-loan" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;endArrow=none;exitX=0.82;exitY=1;entryX=0;entryY=0.5;" source="member" target="loan">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="395" y="136" />
-              <mxPoint x="495" y="136" />
+              <mxPoint x="635" y="496" />
             </Array>
-            <mxPoint as="offset" x="0" y="0" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="is-available" value="" parent="1" edge="1" source="member" target="book" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;edgeStyle=none;endArrow=open;endFill=0;exitX=1;exitY=0.23;entryX=0;entryY=0.23;">
-          <mxGeometry as="geometry" relative="1" x="0" y="-13">
-            <mxPoint as="offset" x="0" y="0" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="checkout" value="" parent="1" edge="1" source="member" target="book" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;edgeStyle=none;endArrow=open;endFill=0;exitX=1;exitY=0.77;entryX=0;entryY=0.77;">
-          <mxGeometry as="geometry" relative="1" x="0" y="13">
-            <mxPoint as="offset" x="0" y="0" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="create-loan" value="" parent="1" edge="1" source="member" target="loan" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=1;exitY=0.92;entryX=0;entryY=0.5;">
-          <mxGeometry as="geometry" relative="1" x="0.07" y="14">
+        <mxCell id="member-reservation" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;endArrow=none;exitX=0.18;exitY=1;entryX=1;entryY=0.5;" source="member" target="reservation">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="705" y="255" />
-              <mxPoint x="705" y="524" />
+              <mxPoint x="510" y="496" />
             </Array>
-            <mxPoint as="offset" x="93" y="0" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="record-loan" value="" parent="1" edge="1" source="member" target="member" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;orthogonalLoop=1;jettySize=auto;exitX=0.75;exitY=1;entryX=0.28;entryY=1;">
-          <mxGeometry as="geometry" relative="1" x="0" y="3">
+        <mxCell id="member-self" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;endArrow=none;exitX=0.23;exitY=0;entryX=0.72;entryY=0;" source="member" target="member">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="498" y="347" />
-              <mxPoint x="408" y="347" />
+              <mxPoint x="520" y="151" />
+              <mxPoint x="615" y="151" />
             </Array>
-            <mxPoint as="offset" x="0" y="0" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="create-reservation" value="" parent="1" edge="1" source="member" target="reservation" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;exitX=0.08;exitY=1;entryX=0;entryY=0.5;">
-          <mxGeometry as="geometry" relative="1" x="0.18" y="13">
-            <Array as="points">
-              <mxPoint x="370" y="389" />
-              <mxPoint x="300" y="389" />
-              <mxPoint x="300" y="545" />
-            </Array>
-            <mxPoint as="offset" x="0" y="0" />
+        <mxCell id="borrow-call-number" value="1: borrow(master, today)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;align=left;">
+          <mxGeometry as="geometry" x="216" y="192" width="241" height="22" />
+        </mxCell>
+        <mxCell id="borrow-call-arrow" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;edgeStyle=none;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="171" y="209" />
+            <mxPoint as="targetPoint" x="207" y="209" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="record-reservation" value="" parent="1" edge="1" source="member" target="member" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=blockThin;endFill=1;labelBackgroundColor=default;fontSize=13;orthogonalLoop=1;jettySize=auto;exitX=0;exitY=0.78;entryX=0;entryY=0.95;">
-          <mxGeometry as="geometry" relative="1" x="0" y="4">
-            <Array as="points">
-              <mxPoint x="323" y="316" />
-              <mxPoint x="312" y="334" />
-            </Array>
-            <mxPoint as="offset" x="-12" y="0" />
+        <mxCell id="reserve-call-number" value="2 [loan = null и читатель согласен]:&lt;br&gt;reserve(master)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;align=left;">
+          <mxGeometry as="geometry" x="216" y="248" width="245" height="37" />
+        </mxCell>
+        <mxCell id="reserve-call-arrow" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;edgeStyle=none;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="171" y="272" />
+            <mxPoint as="targetPoint" x="207" y="272" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="comm-note" value="Если свободных экземпляров нет, borrow возвращает null. Сообщения 2, 2.1 и 2.2 выполняются только при согласии читателя оформить бронь." parent="1" vertex="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=15;fontColor=#182B44;text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontColor=#52647C;fontSize=14;">
-          <mxGeometry as="geometry" x="343" y="630" width="723" height="65" />
+        <mxCell id="is-available-number" value="1.1.1: isAvailable()" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;align=left;">
+          <mxGeometry as="geometry" x="759" y="192" width="205" height="22" />
         </mxCell>
-        <mxCell id="borrow-call-label" value="1: borrow(master, today)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="136" y="183" width="210" height="23" />
+        <mxCell id="is-available-arrow" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;edgeStyle=none;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="710" y="209" />
+            <mxPoint as="targetPoint" x="750" y="209" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="reserve-call-label" value="2 [loan == null и читатель согласен]:&lt;br&gt;reserve(master)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="126" y="250" width="214" height="43" />
+        <mxCell id="checkout-number" value="1.2 [книга доступна]: checkOut()" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;align=left;">
+          <mxGeometry as="geometry" x="759" y="247" width="205" height="38" />
         </mxCell>
-        <mxCell id="can-borrow-label" value="1.1: canBorrow(master)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="360" y="111" width="180" height="23" />
+        <mxCell id="checkout-arrow" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;edgeStyle=none;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="710" y="268" />
+            <mxPoint as="targetPoint" x="750" y="268" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="is-available-label" value="1.1.1: isAvailable()" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="570" y="183" width="308" height="23" />
+        <mxCell id="create-reservation-number" value="2.1: «create»&lt;br&gt;Reservation(master)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;align=left;">
+          <mxGeometry as="geometry" x="352" y="434" width="145" height="37" />
         </mxCell>
-        <mxCell id="checkout-label" value="1.2 [книга доступна]: checkOut()" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="565" y="252" width="314" height="24" />
+        <mxCell id="create-reservation-arrow" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;edgeStyle=none;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="470" y="480" />
+            <mxPoint as="targetPoint" x="430" y="480" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="create-loan-label" value="1.3 [книга доступна]:&lt;br&gt;«create» Loan(master, today)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="718" y="412" width="246" height="49" />
+        <mxCell id="create-loan-number" value="1.3 [книга доступна]:&lt;br&gt;«create» Loan(master, today)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;align=left;">
+          <mxGeometry as="geometry" x="724" y="439" width="178" height="43" />
         </mxCell>
-        <mxCell id="record-loan-label" value="1.4 [книга доступна]:&lt;br&gt;добавить loan в loans" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="373" y="347" width="175" height="45" />
+        <mxCell id="create-loan-arrow" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;edgeStyle=none;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="679" y="480" />
+            <mxPoint as="targetPoint" x="716" y="480" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="create-reservation-label" value="2.1: «create» Reservation(master)" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="92" y="473" width="202" height="29" />
+        <mxCell id="self-calls-number" value="1.1: canBorrow(master)&lt;br&gt;1.4 [книга доступна]: добавить loan в loans&lt;br&gt;2.2: добавить reservation в reservations" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;align=left;">
+          <mxGeometry as="geometry" x="652" y="108" width="300" height="60" />
         </mxCell>
-        <mxCell id="record-reservation-label" value="2.2: добавить reservation&lt;br&gt;в reservations" parent="1" vertex="1" style="html=1;whiteSpace=wrap;text;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#182B44;fontSize=13;align=center;verticalAlign=middle;">
-          <mxGeometry as="geometry" x="127" y="320" width="170" height="42" />
+        <mxCell id="self-calls-arrow" value="" parent="1" edge="1" style="html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;strokeWidth=1.5;strokeColor=#37577D;endArrow=open;endFill=0;labelBackgroundColor=default;fontSize=13;fontColor=#182B44;edgeStyle=none;endArrow=block;endFill=1;endSize=8;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="548" y="136" />
+            <mxPoint as="targetPoint" x="586" y="136" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
